@@ -1,3 +1,4 @@
+**Live demo:** https://answerguard-h758kdycjbpuufbuo5kkcq.streamlit.app/
 # AnswerGuard
 A release check for document chatbots. Independent student concept built for Datopic; not affiliated.
 
