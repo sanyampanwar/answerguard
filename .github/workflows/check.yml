@@ -1,5 +1,8 @@
 name: release-check
-on: [push, workflow_dispatch]
+on:
+  workflow_dispatch:
+  push:
+    paths: ["*.py"]
 jobs:
   test:
     runs-on: ubuntu-latest
