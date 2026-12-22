@@ -43,5 +43,5 @@ def ask(question, protect=True, library=None, secrets=()):
                 return NO_ANSWER, None
             return answer, data.get("source")
         except errors.APIError as error:
-            if error.code not in (429, 503) or model == MODELS[-1]:
+            if error.code not in (429, 500, 503, 504) or model == MODELS[-1]:
                 raise
