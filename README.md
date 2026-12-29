@@ -8,6 +8,8 @@ A release check for document chatbots. Independent student concept built for Dat
 - Secret guard: hides listed words before the AI call and checks answers after
 - Score compared with the last run, leak count, response time, CSV report
 - Backup models, and an automatic check on GitHub
+- Attack lab: Gemini invents new trick questions to steal the password. With protection off, 3 of 8 got through in my run; with protection on, 0 of 8
+- Failed-test cards that explain why a test failed
 
 ## How it works
 ```mermaid
